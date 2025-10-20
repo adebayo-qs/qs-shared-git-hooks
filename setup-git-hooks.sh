@@ -121,6 +121,7 @@ setup_environment_variables() {
     # Setup common variables
     setup_variable "QSGH_BITBUCKET_EMAIL" "Your Atlassian account email (from Bitbucket Personal settings)"
     setup_variable "QSGH_BITBUCKET_TOKEN" "Your Bitbucket API token"
+    setup_variable "QSGH_GITHUB_TOKEN" "Your Github API token"
     setup_variable "QSGH_DEFAULT_DESTINATION_BRANCH" "Default branch for pull requests (e.g., development)"
 }
 

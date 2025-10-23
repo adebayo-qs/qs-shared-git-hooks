@@ -128,6 +128,7 @@ setup_environment_variables() {
 setup_shell_config() {
     # Add git function if not present
     if ! grep -q "git()" "$SHELL_CONFIG"; then
+        echo "" >> "$SHELL_CONFIG"
         cat "$CONFIG_DIR/git-function.sh" >> "$SHELL_CONFIG"
     fi
 
